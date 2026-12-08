@@ -1,11 +1,9 @@
 {
-  "generated_at": "2026-12-04T21:18:54.058188+00:00",
+  "generated_at": "2026-12-08T02:44:47.324079+00:00",
   "history": {
     "spx": {
       "1M": {
         "labels": [
-          "2026-11-05",
-          "2026-11-06",
           "2026-11-09",
           "2026-11-10",
           "2026-11-11",
@@ -24,11 +22,10 @@
           "2026-12-01",
           "2026-12-02",
           "2026-12-03",
-          "2026-12-04"
+          "2026-12-04",
+          "2026-12-07"
         ],
         "data": [
-          7353.73,
-          7376.86,
           7549.94,
           7520.93,
           7619.38,
@@ -47,12 +44,12 @@
           7404.2,
           7401.26,
           7405.98,
-          7297.07
+          7297.07,
+          7222.54
         ]
       },
       "1Y": {
         "labels": [
-          "2025-12-01",
           "2025-12-08",
           "2025-12-15",
           "2025-12-22",
@@ -105,10 +102,9 @@
           "2026-11-16",
           "2026-11-23",
           "2026-11-30",
-          "2026-12-04"
+          "2026-12-07"
         ],
         "data": [
-          6870.4,
           6827.41,
           6834.5,
           6929.94,
@@ -160,8 +156,8 @@
           7561.67,
           6910.39,
           7297.49,
-          7405.98,
-          7297.07
+          7297.07,
+          7222.54
         ]
       },
       "5Y": {
@@ -226,7 +222,7 @@
           "2026-10-01",
           "2026-11-01",
           "2026-12-01",
-          "2026-12-04"
+          "2026-12-07"
         ],
         "data": [
           4515.55,
@@ -288,17 +284,14 @@
           7651.54,
           7580.07,
           7344.73,
-          7405.98,
-          7297.07
+          7297.07,
+          7222.54
         ]
       }
     },
     "gold": {
       "1M": {
         "labels": [
-          "2026-11-04",
-          "2026-11-05",
-          "2026-11-06",
           "2026-11-09",
           "2026-11-10",
           "2026-11-11",
@@ -317,12 +310,11 @@
           "2026-12-01",
           "2026-12-02",
           "2026-12-03",
-          "2026-12-04"
+          "2026-12-04",
+          "2026-12-07",
+          "2026-12-08"
         ],
         "data": [
-          4073.0,
-          4113.5,
-          4074.9,
           4114.5,
           4030.2,
           4000.5,
@@ -341,12 +333,13 @@
           3627.7,
           3679.5,
           3770.9,
-          3806.9
+          3783.3,
+          3784.8,
+          3811.8
         ]
       },
       "1Y": {
         "labels": [
-          "2025-12-01",
           "2025-12-08",
           "2025-12-15",
           "2025-12-22",
@@ -399,10 +392,10 @@
           "2026-11-16",
           "2026-11-23",
           "2026-11-30",
-          "2026-12-04"
+          "2026-12-07",
+          "2026-12-08"
         ],
         "data": [
-          4243.0,
           4328.3,
           4387.3,
           4552.7,
@@ -454,8 +447,9 @@
           3886.3,
           3515.4,
           3639.6,
-          3770.9,
-          3806.9
+          3783.3,
+          3784.8,
+          3812.3
         ]
       },
       "5Y": {
@@ -511,7 +505,7 @@
           "2026-09-01",
           "2026-10-01",
           "2026-12-01",
-          "2026-12-04"
+          "2026-12-08"
         ],
         "data": [
           1795.0,
@@ -564,17 +558,14 @@
           4481.5,
           4186.7,
           3898.9,
-          3770.9,
-          3806.9
+          3783.3,
+          3812.3
         ]
       }
     },
     "oil": {
       "1M": {
         "labels": [
-          "2026-11-04",
-          "2026-11-05",
-          "2026-11-06",
           "2026-11-09",
           "2026-11-10",
           "2026-11-11",
@@ -593,12 +584,11 @@
           "2026-12-01",
           "2026-12-02",
           "2026-12-03",
-          "2026-12-04"
+          "2026-12-04",
+          "2026-12-07",
+          "2026-12-08"
         ],
         "data": [
-          88.12,
-          90.52,
-          90.83,
           86.85,
           86.04,
           86.53,
@@ -617,12 +607,13 @@
           86.41,
           86.99,
           84.36,
-          83.11
+          83.15,
+          81.59,
+          81.12
         ]
       },
       "1Y": {
         "labels": [
-          "2025-12-01",
           "2025-12-08",
           "2025-12-15",
           "2025-12-22",
@@ -675,10 +666,10 @@
           "2026-11-16",
           "2026-11-23",
           "2026-11-30",
-          "2026-12-04"
+          "2026-12-07",
+          "2026-12-08"
         ],
         "data": [
-          60.08,
           57.44,
           56.66,
           56.74,
@@ -730,8 +721,9 @@
           88.56,
           83.98,
           83.08,
-          84.36,
-          83.11
+          83.15,
+          81.59,
+          81.12
         ]
       },
       "5Y": {
@@ -787,7 +779,7 @@
           "2026-09-01",
           "2026-10-01",
           "2026-12-01",
-          "2026-12-04"
+          "2026-12-08"
         ],
         "data": [
           88.15,
@@ -840,33 +832,38 @@
           85.76,
           90.42,
           104.12,
-          84.36,
-          83.11
+          83.15,
+          81.12
         ]
       }
     }
   },
   "fixed_income": {
-    "y2": 4.86,
-    "y10": 5.08,
-    "y30": 5.42,
+    "y2": 4.79,
+    "y10": 5.01,
+    "y30": 5.37,
     "fedfunds": 3.88,
     "cpi": 337.476
   },
   "heat_topics": [
+    {
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "source": "Federal Reserve"
+    },
     {
       "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
       "source": "Federal Reserve"
     },
     {
-      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
       "source": "Federal Reserve"
     },
     {
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
       "source": "Federal Reserve"
     },
     {
@@ -897,11 +894,6 @@
     {
       "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Federal Reserve Board issues enforcement action with former employee of United Community Bank",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm",
       "source": "Federal Reserve"
     }
   ],
