@@ -1,10 +1,9 @@
 {
-  "generated_at": "2026-12-11T06:20:18.622744+00:00",
+  "generated_at": "2026-12-12T06:18:50.594085+00:00",
   "history": {
     "spx": {
       "1M": {
         "labels": [
-          "2026-11-11",
           "2026-11-12",
           "2026-11-13",
           "2026-11-16",
@@ -24,10 +23,10 @@
           "2026-12-07",
           "2026-12-08",
           "2026-12-09",
-          "2026-12-10"
+          "2026-12-10",
+          "2026-12-11"
         ],
         "data": [
-          7619.38,
           7592.4,
           7561.67,
           7416.59,
@@ -47,7 +46,8 @@
           7222.54,
           7257.08,
           7258.07,
-          7046.57
+          7046.57,
+          7066.17
         ]
       },
       "1Y": {
@@ -105,7 +105,7 @@
           "2026-11-23",
           "2026-11-30",
           "2026-12-07",
-          "2026-12-10"
+          "2026-12-11"
         ],
         "data": [
           6827.41,
@@ -160,8 +160,8 @@
           6910.39,
           7297.49,
           7297.07,
-          7046.57,
-          7046.57
+          7066.17,
+          7066.17
         ]
       },
       "5Y": {
@@ -226,7 +226,7 @@
           "2026-10-01",
           "2026-11-01",
           "2026-12-01",
-          "2026-12-10"
+          "2026-12-11"
         ],
         "data": [
           4515.55,
@@ -288,15 +288,14 @@
           7651.54,
           7580.07,
           7344.73,
-          7046.57,
-          7046.57
+          7066.17,
+          7066.17
         ]
       }
     },
     "gold": {
       "1M": {
         "labels": [
-          "2026-11-11",
           "2026-11-12",
           "2026-11-13",
           "2026-11-16",
@@ -320,7 +319,6 @@
           "2026-12-11"
         ],
         "data": [
-          4000.5,
           3885.3,
           3886.3,
           3853.0,
@@ -341,7 +339,7 @@
           3797.1,
           3801.8,
           3745.8,
-          3670.9
+          3743.7
         ]
       },
       "1Y": {
@@ -454,8 +452,8 @@
           3515.4,
           3639.6,
           3783.3,
-          3745.8,
-          3671.3
+          3743.7,
+          3743.7
         ]
       },
       "5Y": {
@@ -564,15 +562,14 @@
           4481.5,
           4186.7,
           3898.9,
-          3801.8,
-          3671.3
+          3743.7,
+          3743.7
         ]
       }
     },
     "oil": {
       "1M": {
         "labels": [
-          "2026-11-11",
           "2026-11-12",
           "2026-11-13",
           "2026-11-16",
@@ -596,7 +593,6 @@
           "2026-12-11"
         ],
         "data": [
-          86.53,
           88.74,
           88.56,
           85.72,
@@ -617,7 +613,7 @@
           82.29,
           82.01,
           81.91,
-          79.1
+          77.2
         ]
       },
       "1Y": {
@@ -730,8 +726,8 @@
           83.98,
           83.08,
           83.15,
-          81.91,
-          79.1
+          77.2,
+          77.2
         ]
       },
       "5Y": {
@@ -840,20 +836,25 @@
           85.76,
           90.42,
           104.12,
-          82.01,
-          79.1
+          77.2,
+          77.2
         ]
       }
     }
   },
   "fixed_income": {
     "y2": 4.78,
-    "y10": 4.92,
-    "y30": 5.31,
+    "y10": 4.93,
+    "y30": 5.3,
     "fedfunds": 3.88,
     "cpi_yoy": 3.73
   },
   "heat_topics": [
+    {
+      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+      "source": "Federal Reserve"
+    },
     {
       "title": "Federal Reserve issues FOMC statement",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
@@ -875,13 +876,13 @@
       "source": "Federal Reserve"
     },
     {
-      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
       "source": "Federal Reserve"
     },
     {
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
       "source": "Federal Reserve"
     },
     {
@@ -897,11 +898,6 @@
     {
       "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
       "source": "Federal Reserve"
     }
   ],
