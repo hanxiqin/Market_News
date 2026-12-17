@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:29:38.449139+00:00",
+  "generated_at": "2026-12-17T18:10:49.829775+00:00",
   "history": {
     "spx": {
       "1M": {
@@ -24,7 +24,8 @@
           "2026-12-11",
           "2026-12-14",
           "2026-12-15",
-          "2026-12-16"
+          "2026-12-16",
+          "2026-12-17"
         ],
         "data": [
           7340.53,
@@ -47,7 +48,8 @@
           7066.17,
           6984.58,
           6893.46,
-          6974.08
+          6974.08,
+          7180.19
         ]
       },
       "1Y": {
@@ -105,7 +107,7 @@
           "2026-11-30",
           "2026-12-07",
           "2026-12-14",
-          "2026-12-16"
+          "2026-12-17"
         ],
         "data": [
           6834.5,
@@ -160,8 +162,8 @@
           7297.49,
           7297.07,
           7066.17,
-          6893.46,
-          6974.08
+          6974.08,
+          7180.2
         ]
       },
       "5Y": {
@@ -226,7 +228,7 @@
           "2026-10-01",
           "2026-11-01",
           "2026-12-01",
-          "2026-12-16"
+          "2026-12-17"
         ],
         "data": [
           4515.55,
@@ -288,15 +290,14 @@
           7651.54,
           7580.07,
           7344.73,
-          6984.58,
-          6974.08
+          6974.08,
+          7180.2
         ]
       }
     },
     "gold": {
       "1M": {
         "labels": [
-          "2026-11-16",
           "2026-11-17",
           "2026-11-18",
           "2026-11-19",
@@ -317,10 +318,10 @@
           "2026-12-11",
           "2026-12-14",
           "2026-12-15",
-          "2026-12-16"
+          "2026-12-16",
+          "2026-12-17"
         ],
         "data": [
-          3853.0,
           3864.2,
           3741.9,
           3685.5,
@@ -341,7 +342,8 @@
           3743.7,
           3689.6,
           3738.1,
-          3677.0
+          3638.8,
+          3730.1
         ]
       },
       "1Y": {
@@ -399,7 +401,7 @@
           "2026-11-30",
           "2026-12-07",
           "2026-12-14",
-          "2026-12-16"
+          "2026-12-17"
         ],
         "data": [
           4387.3,
@@ -454,8 +456,8 @@
           3639.6,
           3783.3,
           3743.7,
-          3738.1,
-          3677.0
+          3638.8,
+          3730.1
         ]
       },
       "5Y": {
@@ -511,7 +513,7 @@
           "2026-09-01",
           "2026-10-01",
           "2026-12-01",
-          "2026-12-16"
+          "2026-12-17"
         ],
         "data": [
           1795.0,
@@ -564,15 +566,14 @@
           4481.5,
           4186.7,
           3898.9,
-          3738.1,
-          3677.0
+          3638.8,
+          3730.1
         ]
       }
     },
     "oil": {
       "1M": {
         "labels": [
-          "2026-11-16",
           "2026-11-17",
           "2026-11-18",
           "2026-11-19",
@@ -593,10 +594,10 @@
           "2026-12-11",
           "2026-12-14",
           "2026-12-15",
-          "2026-12-16"
+          "2026-12-16",
+          "2026-12-17"
         ],
         "data": [
-          85.72,
           86.01,
           83.26,
           83.21,
@@ -617,7 +618,8 @@
           77.2,
           77.52,
           76.08,
-          78.82
+          78.34,
+          80.78
         ]
       },
       "1Y": {
@@ -675,7 +677,7 @@
           "2026-11-30",
           "2026-12-07",
           "2026-12-14",
-          "2026-12-16"
+          "2026-12-17"
         ],
         "data": [
           56.66,
@@ -730,8 +732,8 @@
           83.08,
           83.15,
           77.2,
-          76.08,
-          78.82
+          78.34,
+          80.78
         ]
       },
       "5Y": {
@@ -787,7 +789,7 @@
           "2026-09-01",
           "2026-10-01",
           "2026-12-01",
-          "2026-12-16"
+          "2026-12-17"
         ],
         "data": [
           88.15,
@@ -840,8 +842,8 @@
           85.76,
           90.42,
           104.12,
-          76.08,
-          78.82
+          78.34,
+          80.78
         ]
       }
     }
@@ -854,6 +856,16 @@
     "cpi_yoy": 3.73
   },
   "heat_topics": [
+    {
+      "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+      "source": "Federal Reserve"
+    },
+    {
+      "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+      "source": "Federal Reserve"
+    },
     {
       "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
@@ -892,16 +904,6 @@
     {
       "title": "Federal Reserve announces College Fed Challenge winners",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
       "source": "Federal Reserve"
     }
   ],
