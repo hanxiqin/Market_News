@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:35:46.880208+00:00",
+  "generated_at": "2026-12-30T20:00:15.341363+00:00",
   "history": {
     "spx": {
       "1M": {
@@ -24,7 +24,8 @@
           "2026-12-23",
           "2026-12-24",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "data": [
           7344.73,
@@ -47,7 +48,8 @@
           7378.44,
           7430.93,
           7418.97,
-          7394.8
+          7393.4,
+          7312.59
         ]
       },
       "1Y": {
@@ -105,7 +107,7 @@
           "2026-12-14",
           "2026-12-21",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-30"
         ],
         "data": [
           6858.47,
@@ -160,8 +162,8 @@
           7066.17,
           7301.33,
           7430.93,
-          7418.97,
-          7394.8
+          7393.4,
+          7312.59
         ]
       },
       "5Y": {
@@ -226,7 +228,7 @@
           "2026-10-01",
           "2026-11-01",
           "2026-12-01",
-          "2026-12-29"
+          "2026-12-30"
         ],
         "data": [
           4515.55,
@@ -288,8 +290,8 @@
           7651.54,
           7580.07,
           7344.73,
-          7430.93,
-          7394.8
+          7393.4,
+          7312.59
         ]
       }
     },
@@ -316,7 +318,8 @@
           "2026-12-23",
           "2026-12-24",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "data": [
           3665.8,
@@ -339,7 +342,8 @@
           3618.6,
           3646.7,
           3603.1,
-          3556.5
+          3564.2,
+          3539.8
         ]
       },
       "1Y": {
@@ -397,7 +401,7 @@
           "2026-12-14",
           "2026-12-21",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-30"
         ],
         "data": [
           4329.6,
@@ -452,8 +456,8 @@
           3743.7,
           3677.9,
           3646.7,
-          3603.1,
-          3556.5
+          3564.2,
+          3539.8
         ]
       },
       "5Y": {
@@ -509,7 +513,7 @@
           "2026-09-01",
           "2026-10-01",
           "2026-12-01",
-          "2026-12-29"
+          "2026-12-30"
         ],
         "data": [
           1795.0,
@@ -562,8 +566,8 @@
           4481.5,
           4186.7,
           3898.9,
-          3646.7,
-          3556.5
+          3564.2,
+          3539.8
         ]
       }
     },
@@ -590,7 +594,8 @@
           "2026-12-23",
           "2026-12-24",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "data": [
           82.4,
@@ -613,7 +618,8 @@
           81.29,
           80.93,
           79.89,
-          78.82
+          78.93,
+          76.63
         ]
       },
       "1Y": {
@@ -671,7 +677,7 @@
           "2026-12-14",
           "2026-12-21",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-30"
         ],
         "data": [
           57.32,
@@ -726,8 +732,8 @@
           77.2,
           81.25,
           80.93,
-          79.89,
-          78.82
+          78.93,
+          76.63
         ]
       },
       "5Y": {
@@ -783,7 +789,7 @@
           "2026-09-01",
           "2026-10-01",
           "2026-12-01",
-          "2026-12-29"
+          "2026-12-30"
         ],
         "data": [
           88.15,
@@ -836,8 +842,8 @@
           85.76,
           90.42,
           104.12,
-          80.93,
-          78.82
+          78.93,
+          76.63
         ]
       }
     }
@@ -845,11 +851,16 @@
   "fixed_income": {
     "y2": 4.85,
     "y10": 5.04,
-    "y30": 5.43,
+    "y30": 5.44,
     "fedfunds": 3.88,
     "cpi_yoy": 3.73
   },
   "heat_topics": [
+    {
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "source": "Federal Reserve"
+    },
     {
       "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
@@ -893,11 +904,6 @@
     {
       "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
       "source": "Federal Reserve"
     }
   ],
